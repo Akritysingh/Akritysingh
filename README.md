@@ -1,4 +1,24 @@
-## Hi there 👋
+# Hi 👋 I'm Akrity Singh
+
+🎓 B.Tech CSE Student at Quantum University, Roorkee  
+💻 Learning Web Development  
+
+## Skills
+- HTML
+- CSS
+- JavaScript
+
+## Projects
+- Simple Website
+- Calculator
+
+## Currently Learning
+- Web Development
+- JavaScript
+
+## Languages
+- Hindi
+- English
 
 <!--
 **Akritysingh/Akritysingh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
